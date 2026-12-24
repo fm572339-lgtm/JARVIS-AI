@@ -29,6 +29,11 @@ jobs:
         with:
           gradle-version: '8.9'
 
+      - name: Extract project
+        run: |
+          unzip -o JARVIS_AI_Android_Cloud_Build.zip -d .
+          ls -la
+
       - name: Build APK
         run: gradle assembleDebug
 
